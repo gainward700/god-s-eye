@@ -229,7 +229,7 @@ export function parseLibraryJson(text) {
  * @param {string} text
  * @returns {string[][]}
  */
-export function parseCsvRows(text) {
+export function parseCsvRows(text, delimiter = ',') {
   const rows = [];
   let row = [];
   let field = '';
@@ -247,7 +247,7 @@ export function parseCsvRows(text) {
       continue;
     }
     if (char === '"' && field === '') quoted = true;
-    else if (char === ',') {
+    else if (char === delimiter) {
       row.push(field);
       field = '';
     } else if (char === '\n' || char === '\r') {
@@ -264,8 +264,20 @@ export function parseCsvRows(text) {
   return rows;
 }
 
-function csvCandidates(text, columns) {
-  const rows = parseCsvRows(text);
+function csvAlias(name) {
+  const alias = String(name)
+    .replace(/[^A-Za-z0-9_.:-]+/g, '_')
+    .replace(/_+/g, '_')
+    .replace(/^_+|_+$/g, '');
+  return alias && alias !== name && /^[A-Za-z_]/.test(alias) ? alias : '';
+}
+
+function csvCandidates(text, source = {}) {
+  const columns = source.columns;
+  const delimiter = source.delimiter ?? ',';
+  if (delimiter !== ',' && delimiter !== ';')
+    throw new LibraryFormatError('CSV delimiter must be comma or semicolon');
+  const rows = parseCsvRows(text, delimiter);
   if (rows.length < 1) throw new LibraryFormatError('CSV has no header');
   const header = rows[0].map((name) => name.trim());
   const lower = header.map((name) => name.toLowerCase());
@@ -280,8 +292,12 @@ function csvCandidates(text, columns) {
   return rows.slice(1).map((values) => {
     const properties = {};
     header.forEach((name, index) => {
-      if (index !== latIndex && index !== lonIndex && name)
-        properties[name] = values[index] ?? '';
+      if (index !== latIndex && index !== lonIndex && name) {
+        const value = values[index] ?? '';
+        properties[name] = value;
+        const alias = csvAlias(name);
+        if (alias && properties[alias] === undefined) properties[alias] = value;
+      }
     });
     const lat = Number.parseFloat(values[latIndex]);
     const lon = Number.parseFloat(values[lonIndex]);
@@ -813,7 +829,7 @@ export function probeLibraryGrid(text, entry) {
 export function parseLibraryBody(format, text, source = {}, display = {}) {
   if (format === 'csv')
     return {
-      candidates: csvCandidates(text, source.columns),
+      candidates: csvCandidates(text, source),
       exceededTransferLimit: false,
     };
   if (format === 'geojsonl') {

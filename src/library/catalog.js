@@ -83,6 +83,10 @@ import mdStatewideImagery from './entries/md-statewide-imagery.json' with { type
 import meStatewideImagery from './entries/me-statewide-imagery.json' with { type: 'json' };
 import melbournePedestrianCounters from './entries/melbourne-pedestrian-counters.json' with { type: 'json' };
 import metNorwayAlerts from './entries/met-norway-alerts.json' with { type: 'json' };
+import meteoswissAirTemperature from './entries/meteoswiss-air-temperature.json' with { type: 'json' };
+import meteoswissHumidity from './entries/meteoswiss-humidity.json' with { type: 'json' };
+import meteoswissPrecipitation from './entries/meteoswiss-precipitation.json' with { type: 'json' };
+import meteoswissWindGusts from './entries/meteoswiss-wind-gusts.json' with { type: 'json' };
 import miStatewideImagery from './entries/mi-statewide-imagery.json' with { type: 'json' };
 import mountainVillageCo from './entries/mountain-village-co.json' with { type: 'json' };
 import msStatewideImagery from './entries/ms-statewide-imagery.json' with { type: 'json' };
@@ -220,6 +224,10 @@ export const LIBRARY_MANIFESTS = Object.freeze([
   meStatewideImagery,
   melbournePedestrianCounters,
   metNorwayAlerts,
+  meteoswissAirTemperature,
+  meteoswissHumidity,
+  meteoswissPrecipitation,
+  meteoswissWindGusts,
   miStatewideImagery,
   mountainVillageCo,
   msStatewideImagery,

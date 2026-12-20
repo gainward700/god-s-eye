@@ -963,6 +963,7 @@ export const LAYER_STATE_REGISTRY = Object.freeze([
     disposition: 'enabled-only',
   }),
   Object.freeze({ id: 'news', token: '00', disposition: 'enabled-only' }),
+  Object.freeze({ id: 'postauto', token: '03', disposition: 'enabled-only' }),
   Object.freeze({
     id: 'radio',
     token: 'r',
@@ -1017,6 +1018,8 @@ export const LAYER_STATE_REGISTRY = Object.freeze([
     disposition: 'enabled+options',
     optionOwner: 'traffic',
   }),
+  Object.freeze({ id: 'traffic-counters', token: '04', disposition: 'enabled-only' }),
+  Object.freeze({ id: 'traffic-situations', token: '05', disposition: 'enabled-only' }),
   Object.freeze({
     id: 'transit',
     token: 'j',

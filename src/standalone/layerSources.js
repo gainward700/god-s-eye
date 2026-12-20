@@ -22,6 +22,8 @@ import { createWindSource } from '../layers/wind/source.js';
 import { createFirmsSource } from '../layers/firms/source.js';
 import { createGhostMapsSource } from '../layers/ghostMaps/source.js';
 import { createNewsSource } from '../layers/news/source.js';
+import { createPostAutoSource } from '../layers/postauto/source.js';
+import { createTrafficCountersSource, createTrafficSituationsSource } from '../layers/swissRoadTraffic/source.js';
 import { createShipwrecksSource } from '../layers/shipwrecks/source.js';
 import { createMapillarySource } from '../layers/streetLevel/providers/mapillary/source.js';
 import { createReferenceSources } from '../sources/reference.js';
@@ -92,6 +94,9 @@ export function createStandaloneLayerSources(
     // without it, answers "not configured", which the layer shows as
     // unavailable without retrying.
     news: createNewsSource(),
+    postauto: createPostAutoSource(),
+    'traffic-counters': createTrafficCountersSource(),
+    'traffic-situations': createTrafficSituationsSource(),
     shipwrecks: createShipwrecksSource(),
     wind: createWindSource(),
     weather: createWeatherSource(),

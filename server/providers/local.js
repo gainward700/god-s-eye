@@ -43,6 +43,8 @@ import { inaturalistProxy } from './inaturalist/observations.js';
 import { acartiaProxy } from './acartia.js';
 import { cycloneProxy } from './cyclones.js';
 import { windProxy } from './wind.js';
+import { postautoProxy } from './postauto.js';
+import { trafficCountersProxy, trafficSituationsProxy } from './swissRoadTraffic.js';
 import { libraryProxy } from './library.js';
 import { layerCountsEndpoint } from './common/layerCounts.js';
 
@@ -102,6 +104,9 @@ function localProviderPlugins({
     firePerimetersProxy(),
     gnssIntegrityProxy(),
     libraryProxy(),
+    postautoProxy(),
+    trafficCountersProxy(),
+    trafficSituationsProxy(),
     ghostMapsProxy(),
     shipwrecksProxy(),
     droneAirspaceProxy(),

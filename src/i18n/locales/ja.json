@@ -5280,5 +5280,16 @@
   "Show news from everywhere": "すべての地域のニュースを表示",
   "Hotspot": "ホットスポット",
   "All hotspots": "すべてのホットスポット",
-  "Draw or select a shape first.": "先に図形を描くか選択してください。"
+  "Draw or select a shape first.": "先に図形を描くか選択してください。",
+  "Traffic counters": "交通カウンター",
+  "Traffic situations": "交通情報",
+  "Last minute, one detector": "直前の1分、検出器1台",
+  "Road messages": "道路情報",
+  "Active traffic messages from ASTRA: jams, works, closures. Placed from coordinates or the TMC location table. Source: opentransportdata.swiss.": "ASTRAの有効な交通情報です。渋滞、工事、通行止め。座標またはTMC位置表から配置します。出典: opentransportdata.swiss。",
+  "PostAuto estimated": "PostAuto推定",
+  "PostAuto unavailable": "PostAutoを利用できません",
+  "Zoom closer to estimate PostAuto positions": "PostAutoの位置を推定するには拡大してください",
+  "Estimated from the timetable and delays via transport.opendata.ch. Not a GPS position. Data: opentransportdata.swiss.": "transport.opendata.chの時刻表と遅延から推定しています。GPS位置ではありません。データ: opentransportdata.swiss。",
+  "Each marker is one detector on one lane, not a region. The number is vehicles that passed in the last completed minute. Close up, cars are drawn from that count and the measured average speed. They are not tracked vehicles. Source: ASTRA / opentransportdata.swiss.": "各マーカーは1車線の検出器であり、地域の合計ではありません。数字は直前に終わった1分間に通過した車両数です。近づくと、その台数と測定された平均速度から車を描きます。追跡された車両ではありません。出典: ASTRA / opentransportdata.swiss。",
+  "Traffic counters unavailable": "交通カウンターを利用できません"
 }

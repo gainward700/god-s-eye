@@ -5280,5 +5280,16 @@
   "Show news from everywhere": "显示所有地区的新闻",
   "Hotspot": "热点",
   "All hotspots": "所有热点",
-  "Draw or select a shape first.": "请先绘制或选择一个形状。"
+  "Draw or select a shape first.": "请先绘制或选择一个形状。",
+  "Traffic counters": "交通计数器",
+  "Traffic situations": "交通消息",
+  "Last minute, one detector": "上一分钟，单个检测器",
+  "Road messages": "道路消息",
+  "Active traffic messages from ASTRA: jams, works, closures. Placed from coordinates or the TMC location table. Source: opentransportdata.swiss.": "ASTRA 的有效交通消息：拥堵、施工、封闭。根据坐标或 TMC 位置表放置。来源：opentransportdata.swiss。",
+  "PostAuto estimated": "PostAuto 估算",
+  "PostAuto unavailable": "PostAuto 不可用",
+  "Zoom closer to estimate PostAuto positions": "请放大以估算 PostAuto 位置",
+  "Estimated from the timetable and delays via transport.opendata.ch. Not a GPS position. Data: opentransportdata.swiss.": "根据 transport.opendata.ch 的时刻表和延误估算。不是 GPS 位置。数据：opentransportdata.swiss。",
+  "Each marker is one detector on one lane, not a region. The number is vehicles that passed in the last completed minute. Close up, cars are drawn from that count and the measured average speed. They are not tracked vehicles. Source: ASTRA / opentransportdata.swiss.": "每个标记是一条车道上的一个检测器，不是一个地区。数字是上一完整分钟通过的车辆。靠近时，汽车按该数量和测得的平均速度绘制。它们不是被追踪的车辆。来源：ASTRA / opentransportdata.swiss。",
+  "Traffic counters unavailable": "交通计数器不可用"
 }

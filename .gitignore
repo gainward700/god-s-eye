@@ -29,3 +29,8 @@ changelog.d/.assembling/
 
 # Fork-only package boundary additions (npm run check:boundaries -- --local).
 scripts/package-boundaries.local.json
+
+.gev-dev.pid
+.data/tmc/7.3/
+.data/tmc/7.4/
+.data/tmc/7.5/

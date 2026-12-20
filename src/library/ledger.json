@@ -129,5 +129,9 @@
   ["usgs-stream-gage-height", "3j"],
   ["usgs-stream-discharge", "3k"],
   ["usgs-lake-reservoir-levels", "3l"],
-  ["usgs-spring-gauges", "3m"]
+  ["usgs-spring-gauges", "3m"],
+  ["meteoswiss-air-temperature", "3n"],
+  ["meteoswiss-humidity", "3o"],
+  ["meteoswiss-precipitation", "3p"],
+  ["meteoswiss-wind-gusts", "3q"]
 ]

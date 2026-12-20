@@ -34,6 +34,8 @@ import { createApplicationAirQuality } from './layers/airQuality.js';
 import { createApplicationFirePerimeters } from './layers/perimeters.js';
 import { createGnssIntegrityLayer } from '../layers/gnss/index.js';
 import { createApplicationGhostMaps } from './layers/ghostMaps.js';
+import { createApplicationPostAuto } from './layers/postauto.js';
+import { createApplicationTrafficCounters, createApplicationTrafficSituations } from './layers/swissRoadTraffic.js';
 import { createApplicationShipwrecks } from './layers/shipwrecks.js';
 import { createApplicationDroneAirspace } from './layers/droneAirspace.js';
 import { createNewsLayer } from '../layers/news/index.js';
@@ -198,6 +200,9 @@ export function createApplicationCatalog({
           windowMs: sources['gnss-integrity'].windowMs,
         }),
         createApplicationGhostMaps({ source: sources['s2-ghostmaps'] }),
+        createApplicationPostAuto({ source: sources.postauto }),
+        createApplicationTrafficCounters({ source: sources['traffic-counters'] }),
+        createApplicationTrafficSituations({ source: sources['traffic-situations'] }),
         createApplicationShipwrecks({ source: sources.shipwrecks }),
         createApplicationDroneAirspace({
           source: sources['drone-airspace'],

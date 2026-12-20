@@ -430,6 +430,19 @@ export const LUXEMBOURG_ANCHORS = [
   { lat: 49.8472, lon: 6.1042 }, // Ettelbruck
 ];
 
+/** Geneva INFOMOB traffic cameras: keyless SITG catalog, stills on app2.ge.ch. */
+export const GENEVA_CAMERAS_URL =
+  'https://vector.sitg.ge.ch/arcgis/rest/services/INFOMOB_CAMERA/MapServer/0/query?where=1%3D1&outFields=OBJECTID,NOM,DIRECTION_ALLER,DIRECTION_RETOUR,IMAGE_ALLER,IMAGE_RETOUR&returnGeometry=true&outSR=4326&f=json';
+/** The only directory Geneva camera frames may come from. */
+export const GENEVA_IMAGE_ORIGIN = 'https://app2.ge.ch/tercameras/';
+/** Byte ceiling for the Geneva catalog read. */
+export const GENEVA_MAX_CATALOG_BYTES = 1024 * 1024;
+/** Ground-elevation prior in metres for the Geneva lakeshore and motorway cameras. */
+export const GENEVA_GROUND_ELEVATION_M = 400;
+/** Above the 9 published locations, so a default install keeps them all. */
+export const DEFAULT_GENEVA_MAX_SOURCES = 20;
+export const GENEVA_ANCHORS = [{ lat: 46.2044, lon: 6.1432 }];
+
 /** Hong Kong Transport Department traffic snapshot cameras: keyless English
  * locations XML on DATA.GOV.HK; frames are stills on the TD CCTV host. */
 export const DEFAULT_HK_CAMERAS_URL =

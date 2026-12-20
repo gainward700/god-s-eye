@@ -195,6 +195,7 @@ const SOURCE_KEYS = new Set([
   'fetch',
   'query',
   'columns',
+  'delimiter',
   'records',
   'partitions',
   'view',
@@ -472,6 +473,13 @@ function checkSource(entry, errors) {
     if (source.query !== undefined) errors.push('a grid takes no source.query');
     if (source.maxFeatures !== undefined)
       errors.push('a grid takes no source.maxFeatures (use source.maxCells)');
+  }
+  if (source.delimiter !== undefined) {
+    if (
+      source.format !== 'csv' ||
+      (source.delimiter !== ',' && source.delimiter !== ';')
+    )
+      errors.push('source.delimiter must be "," or ";" (csv only)');
   }
   if (source.columns !== undefined) {
     const valid =

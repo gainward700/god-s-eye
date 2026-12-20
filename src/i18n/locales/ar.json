@@ -6180,5 +6180,16 @@
   "Show news from everywhere": "عرض الأخبار من كل مكان",
   "Hotspot": "بؤرة ساخنة",
   "All hotspots": "كل البؤر الساخنة",
-  "Draw or select a shape first.": "ارسم شكلًا أو اختره أولًا."
+  "Draw or select a shape first.": "ارسم شكلًا أو اختره أولًا.",
+  "Traffic counters": "عدادات المرور",
+  "Traffic situations": "رسائل المرور",
+  "Last minute, one detector": "الدقيقة الأخيرة، كاشف واحد",
+  "Road messages": "رسائل الطريق",
+  "Active traffic messages from ASTRA: jams, works, closures. Placed from coordinates or the TMC location table. Source: opentransportdata.swiss.": "رسائل مرور نشطة من ASTRA: ازدحام وأعمال وإغلاقات. توضع من الإحداثيات أو جدول TMC. المصدر: opentransportdata.swiss.",
+  "PostAuto estimated": "PostAuto تقديري",
+  "PostAuto unavailable": "PostAuto غير متاح",
+  "Zoom closer to estimate PostAuto positions": "قرّب العرض لتقدير مواقع PostAuto",
+  "Estimated from the timetable and delays via transport.opendata.ch. Not a GPS position. Data: opentransportdata.swiss.": "مقدّر من الجدول والتأخير عبر transport.opendata.ch. ليس موقع GPS. البيانات: opentransportdata.swiss.",
+  "Each marker is one detector on one lane, not a region. The number is vehicles that passed in the last completed minute. Close up, cars are drawn from that count and the measured average speed. They are not tracked vehicles. Source: ASTRA / opentransportdata.swiss.": "كل علامة هي كاشف على مسار واحد وليست منطقة. الرقم هو المركبات التي مرت في آخر دقيقة مكتملة. عن قرب تُرسم السيارات من ذلك العدد ومتوسط السرعة المقاس. ليست مركبات متتبعة. المصدر: ASTRA / opentransportdata.swiss.",
+  "Traffic counters unavailable": "عدادات المرور غير متاحة"
 }

@@ -10,6 +10,7 @@ import { loadGroundHeights, joinGroundHeights } from './groundHeights.js';
 import { cameraRegion, normalizeSourceItem } from './normalize.js';
 import { loadIllinoisSources } from './illinois.js';
 import { loadLithuaniaSources } from './lithuania.js';
+import { loadGenevaSources } from './geneva.js';
 import { loadLuxembourgSources } from './luxembourg.js';
 import { loadOttawaSourcesFromOpenData } from './ottawa.js';
 import { loadQuebecSources, QUEBEC_CAMERA_SOURCE_COUNT } from './quebec.js';
@@ -142,6 +143,11 @@ const LIVE_PACKS = [
     name: 'luxembourg',
     enabled: () => envEnabled('CCTV_LUXEMBOURG_ENABLED'),
     load: loadLuxembourgSources,
+  },
+  {
+    name: 'geneva',
+    enabled: () => envEnabled('CCTV_GENEVA_ENABLED'),
+    load: loadGenevaSources,
   },
   {
     name: 'hk',

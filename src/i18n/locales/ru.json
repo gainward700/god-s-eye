@@ -5820,5 +5820,16 @@
   "Show news from everywhere": "Показать новости отовсюду",
   "Hotspot": "Горячая точка",
   "All hotspots": "Все горячие точки",
-  "Draw or select a shape first.": "Сначала нарисуйте или выберите фигуру."
+  "Draw or select a shape first.": "Сначала нарисуйте или выберите фигуру.",
+  "Traffic counters": "Счётчики трафика",
+  "Traffic situations": "Дорожные сообщения",
+  "Last minute, one detector": "Последняя минута, один датчик",
+  "Road messages": "Сообщения о дороге",
+  "Active traffic messages from ASTRA: jams, works, closures. Placed from coordinates or the TMC location table. Source: opentransportdata.swiss.": "Активные сообщения ASTRA: заторы, работы, перекрытия. Размещены по координатам или таблице TMC. Источник: opentransportdata.swiss.",
+  "PostAuto estimated": "PostAuto, оценка",
+  "PostAuto unavailable": "PostAuto недоступен",
+  "Zoom closer to estimate PostAuto positions": "Приблизьте вид, чтобы оценить позиции PostAuto",
+  "Estimated from the timetable and delays via transport.opendata.ch. Not a GPS position. Data: opentransportdata.swiss.": "Оценка по расписанию и опозданиям через transport.opendata.ch. Это не GPS-позиция. Данные: opentransportdata.swiss.",
+  "Each marker is one detector on one lane, not a region. The number is vehicles that passed in the last completed minute. Close up, cars are drawn from that count and the measured average speed. They are not tracked vehicles. Source: ASTRA / opentransportdata.swiss.": "Каждый маркер — один датчик на одной полосе, а не регион. Число — машины, проехавшие за последнюю завершённую минуту. Вблизи машины рисуются по этому числу и измеренной средней скорости. Это не отслеживаемые машины. Источник: ASTRA / opentransportdata.swiss.",
+  "Traffic counters unavailable": "Счётчики трафика недоступны"
 }

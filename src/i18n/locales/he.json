@@ -5640,5 +5640,16 @@
   "Show news from everywhere": "הצגת חדשות מכל מקום",
   "Hotspot": "מוקד",
   "All hotspots": "כל המוקדים",
-  "Draw or select a shape first.": "שרטט או בחר צורה תחילה."
+  "Draw or select a shape first.": "שרטט או בחר צורה תחילה.",
+  "Traffic counters": "מוני תנועה",
+  "Traffic situations": "הודעות תנועה",
+  "Last minute, one detector": "הדקה האחרונה, גלאי אחד",
+  "Road messages": "הודעות דרך",
+  "Active traffic messages from ASTRA: jams, works, closures. Placed from coordinates or the TMC location table. Source: opentransportdata.swiss.": "הודעות תנועה פעילות של ASTRA: פקקים, עבודות, חסימות. ממוקמות לפי קואורדינטות או טבלת TMC. מקור: opentransportdata.swiss.",
+  "PostAuto estimated": "PostAuto משוער",
+  "PostAuto unavailable": "PostAuto לא זמין",
+  "Zoom closer to estimate PostAuto positions": "התקרבו כדי להעריך מיקומי PostAuto",
+  "Estimated from the timetable and delays via transport.opendata.ch. Not a GPS position. Data: opentransportdata.swiss.": "מוערך מלוח הזמנים והאיחורים דרך transport.opendata.ch. לא מיקום GPS. נתונים: opentransportdata.swiss.",
+  "Each marker is one detector on one lane, not a region. The number is vehicles that passed in the last completed minute. Close up, cars are drawn from that count and the measured average speed. They are not tracked vehicles. Source: ASTRA / opentransportdata.swiss.": "כל סמן הוא גלאי בנתיב אחד, לא אזור. המספר הוא כלי הרכב שעברו בדקה האחרונה שהסתיימה. מקרוב מכוניות מצוירות לפי המספר והמהירות הממוצעת שנמדדה. אלה לא כלי רכב במעקב. מקור: ASTRA / opentransportdata.swiss.",
+  "Traffic counters unavailable": "מוני התנועה אינם זמינים"
 }

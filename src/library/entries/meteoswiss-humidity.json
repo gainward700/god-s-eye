@@ -1,0 +1,36 @@
+{
+  "id": "meteoswiss-humidity",
+  "kind": "dataset",
+  "family": "weather",
+  "title": "SwissMetNet humidity (MeteoSwiss)",
+  "provider": "MeteoSwiss",
+  "description": "Current relative humidity from the SwissMetNet automatic weather stations, updated about every 10 minutes.",
+  "icon": "◈",
+  "maintainer": "local:gods-eye-view",
+  "coverage": { "countries": ["CH", "LI"], "bbox": [5.9, 45.8, 10.5, 47.9] },
+  "source": {
+    "format": "csv",
+    "url": "https://data.geo.admin.ch/ch.meteoschweiz.messwerte-luftfeuchtigkeit-10min/ch.meteoschweiz.messwerte-luftfeuchtigkeit-10min_en.csv",
+    "delimiter": ";",
+    "columns": { "lat": "Latitude", "lon": "Longitude" },
+    "fetch": "proxied",
+    "cacheSeconds": 300,
+    "maxBytes": 1048576,
+    "maxFeatures": 250
+  },
+  "display": {
+    "color": "#a5f3fc",
+    "label": "Station",
+    "fields": ["Humidity", "Measurement_date"]
+  },
+  "licence": {
+    "name": "CC BY 4.0 (MeteoSwiss Open Data)",
+    "url": "https://opendatadocs.meteoswiss.ch/general/terms-of-use"
+  },
+  "attribution": {
+    "text": "Source: MeteoSwiss",
+    "url": "https://www.meteoswiss.admin.ch"
+  },
+  "status": "community",
+  "reviewed": "2026-12-20"
+}

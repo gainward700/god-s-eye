@@ -5460,5 +5460,16 @@
   "Show news from everywhere": "Visa nyheter från överallt",
   "Hotspot": "Oroshärd",
   "All hotspots": "Alla oroshärdar",
-  "Draw or select a shape first.": "Rita eller välj en form först."
+  "Draw or select a shape first.": "Rita eller välj en form först.",
+  "Traffic counters": "Trafikräknare",
+  "Traffic situations": "Trafikmeddelanden",
+  "Last minute, one detector": "Senaste minuten, en detektor",
+  "Road messages": "Vägmeddelanden",
+  "Active traffic messages from ASTRA: jams, works, closures. Placed from coordinates or the TMC location table. Source: opentransportdata.swiss.": "Aktiva trafikmeddelanden från ASTRA: köer, vägarbeten, avstängningar. Placerade från koordinater eller TMC-tabellen. Källa: opentransportdata.swiss.",
+  "PostAuto estimated": "PostAuto uppskattad",
+  "PostAuto unavailable": "PostAuto otillgänglig",
+  "Zoom closer to estimate PostAuto positions": "Zooma närmare för att uppskatta PostAuto-positioner",
+  "Estimated from the timetable and delays via transport.opendata.ch. Not a GPS position. Data: opentransportdata.swiss.": "Uppskattad från tidtabell och förseningar via transport.opendata.ch. Inte en GPS-position. Data: opentransportdata.swiss.",
+  "Each marker is one detector on one lane, not a region. The number is vehicles that passed in the last completed minute. Close up, cars are drawn from that count and the measured average speed. They are not tracked vehicles. Source: ASTRA / opentransportdata.swiss.": "Varje markör är en detektor på ett körfält, inte en region. Siffran är fordonen som passerade under den senast avslutade minuten. På nära håll ritas bilar från det antalet och den uppmätta medelhastigheten. De är inte spårade fordon. Källa: ASTRA / opentransportdata.swiss.",
+  "Traffic counters unavailable": "Trafikräknare otillgängliga"
 }

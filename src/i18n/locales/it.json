@@ -5640,5 +5640,16 @@
   "Show news from everywhere": "Mostra notizie da ovunque",
   "Hotspot": "Focolaio",
   "All hotspots": "Tutti i focolai",
-  "Draw or select a shape first.": "Prima disegna o seleziona una forma."
+  "Draw or select a shape first.": "Prima disegna o seleziona una forma.",
+  "Traffic counters": "Contatori del traffico",
+  "Traffic situations": "Messaggi sul traffico",
+  "Last minute, one detector": "Ultimo minuto, un rilevatore",
+  "Road messages": "Messaggi stradali",
+  "Active traffic messages from ASTRA: jams, works, closures. Placed from coordinates or the TMC location table. Source: opentransportdata.swiss.": "Messaggi attivi dell’ASTRA: code, cantieri, chiusure. Posizionati da coordinate o dalla tabella TMC. Fonte: opentransportdata.swiss.",
+  "PostAuto estimated": "PostAuto stimato",
+  "PostAuto unavailable": "PostAuto non disponibile",
+  "Zoom closer to estimate PostAuto positions": "Avvicina la vista per stimare le posizioni PostAuto",
+  "Estimated from the timetable and delays via transport.opendata.ch. Not a GPS position. Data: opentransportdata.swiss.": "Stimato da orario e ritardi tramite transport.opendata.ch. Non è una posizione GPS. Dati: opentransportdata.swiss.",
+  "Each marker is one detector on one lane, not a region. The number is vehicles that passed in the last completed minute. Close up, cars are drawn from that count and the measured average speed. They are not tracked vehicles. Source: ASTRA / opentransportdata.swiss.": "Ogni marcatore è un rilevatore su una corsia, non una regione. Il numero indica i veicoli passati nell’ultimo minuto concluso. Da vicino le auto sono disegnate da quel numero e dalla velocità media misurata. Non sono veicoli tracciati. Fonte: ASTRA / opentransportdata.swiss.",
+  "Traffic counters unavailable": "Contatori del traffico non disponibili"
 }

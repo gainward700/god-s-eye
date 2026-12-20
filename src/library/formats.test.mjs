@@ -124,6 +124,20 @@ test('CSV parsing follows RFC 4180 and finds lat/lon columns', () => {
   assert.throws(() => parseCsvRows('"open'), /unterminated/);
 });
 
+test('semicolon CSV keeps WGS84 columns and adds display aliases', () => {
+  const { candidates } = parseLibraryBody(
+    'csv',
+    '"Station";"Temperature °C";"Latitude";"Longitude"\n"Arosa";-4.2;46.78;9.68\n',
+    {
+      delimiter: ';',
+      columns: { lat: 'Latitude', lon: 'Longitude' },
+    },
+  );
+  assert.deepEqual(candidates[0].geometry.coordinates, [9.68, 46.78]);
+  assert.equal(candidates[0].properties.Station, 'Arosa');
+  assert.equal(candidates[0].properties.Temperature_C, '-4.2');
+});
+
 test('explicit CSV columns win over the guessed ones', () => {
   const { candidates } = parseLibraryBody(
     'csv',
